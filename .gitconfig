@@ -1,0 +1,6 @@
+[user]
+	name = Efe Pham
+	email = efe-pham66@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
